@@ -68,3 +68,19 @@ for VSL; $10,000 for value per QALY; 0.01 billion; 0.1 million), equals the prin
 reported with both values; none is tuned away. Deterministic: interval "n/a — deterministic arithmetic".
 The QALY denominators (19.6, 11.8, 7.94) are taken as printed; their HRQL input (Hanmer 2006 EQ-5D) is not openly
 available, so this run reproduces the valuation arithmetic, not the QALY denominator.
+
+## APPEND 2026-11-30 (win-rebuild R3, before cea_repro.py runs) — the engine's cost-utility core vs a published CEA
+Published evaluation to reproduce: Alarid-Escudero F, Krijkamp EM, Enns EA, et al. An Introductory Tutorial on Cohort
+State-Transition Models in R Using a Cost-Effectiveness Analysis Example. Med Decis Making. 2023;43(1):3-20.
+doi:10.1177/0272989X221103163 (PMC9742144,
+read from pmc.ncbi.nlm.nih.gov 2026-11-30). Authors are the DARTH workgroup (CISNET-funded decision modelers).
+Inputs, ONLY as printed (Table 2 and the paper's parameter code): 25-year-old cohort, 75 annual cycles, states H, S1,
+S2, D; rates r_HS1 0.15, r_S1H 0.5, r_S1S2 0.105, r_HD 0.002; HR death S1 3, S2 10; rate-to-probability p = 1-exp(-r);
+non-death transitions conditional on surviving the cycle; costs H 2,000, S1 4,000, S2 15,000, D 0; utilities 1, 0.75,
+0.5, 0; treatment A $12,000/yr in S1 and S2, utility 0.95 in S1; treatment B HR 0.6 on S1->S2, cost $13,000/yr in S1
+and S2 (text and code; Table 2 prints $12,000 — the printed results are declared to follow the code, and the $12,000
+reading is also run and reported); 3% discount on costs and QALYs from cycle 0; Simpson's 1/3 within-cycle correction.
+Quantities declared: Table 3 cohort trace, cycles 0-5 under SoC (24 values, 3 decimals); Table 4 costs (4, whole
+dollars) and QALYs (4, 3 decimals); Table 5 incremental costs (2), incremental QALYs (2), ICERs (2, whole dollars),
+dominance status (4). Match rule, fixed now: our unrounded value, rounded as printed, equals the printed string.
+Every mismatch reported with both values; none tuned away. Deterministic: "n/a — deterministic arithmetic".

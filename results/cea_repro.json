@@ -1,0 +1,338 @@
+{
+ "source": "Alarid-Escudero et al., Med Decis Making 2023;43(1):3-20, doi:10.1177/0272989X221103163",
+ "registry": "BASELINE-REGISTRY.md APPEND 2026-11-30",
+ "matched": 42,
+ "declared": 42,
+ "rows": [
+  {
+   "quantity": "Table3 cycle0 H",
+   "ours": "1.000",
+   "printed": "1.000",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle0 S1",
+   "ours": "0.000",
+   "printed": "0.000",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle0 S2",
+   "ours": "0.000",
+   "printed": "0.000",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle0 D",
+   "ours": "0.000",
+   "printed": "0.000",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle1 H",
+   "ours": "0.859",
+   "printed": "0.859",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle1 S1",
+   "ours": "0.139",
+   "printed": "0.139",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle1 S2",
+   "ours": "0.000",
+   "printed": "0.000",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle1 D",
+   "ours": "0.002",
+   "printed": "0.002",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle2 H",
+   "ours": "0.792",
+   "printed": "0.792",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle2 S1",
+   "ours": "0.189",
+   "printed": "0.189",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle2 S2",
+   "ours": "0.014",
+   "printed": "0.014",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle2 D",
+   "ours": "0.005",
+   "printed": "0.005",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle3 H",
+   "ours": "0.755",
+   "printed": "0.755",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle3 S1",
+   "ours": "0.206",
+   "printed": "0.206",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle3 S2",
+   "ours": "0.032",
+   "printed": "0.032",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle3 D",
+   "ours": "0.008",
+   "printed": "0.008",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle4 H",
+   "ours": "0.729",
+   "printed": "0.729",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle4 S1",
+   "ours": "0.208",
+   "printed": "0.208",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle4 S2",
+   "ours": "0.052",
+   "printed": "0.052",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle4 D",
+   "ours": "0.011",
+   "printed": "0.011",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle5 H",
+   "ours": "0.707",
+   "printed": "0.707",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle5 S1",
+   "ours": "0.206",
+   "printed": "0.206",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle5 S2",
+   "ours": "0.072",
+   "printed": "0.072",
+   "match": true
+  },
+  {
+   "quantity": "Table3 cycle5 D",
+   "ours": "0.015",
+   "printed": "0.015",
+   "match": true
+  },
+  {
+   "quantity": "Table4 cost SoC",
+   "ours": "151,580",
+   "printed": "151,580",
+   "match": true
+  },
+  {
+   "quantity": "Table4 QALY SoC",
+   "ours": "20.711",
+   "printed": "20.711",
+   "match": true
+  },
+  {
+   "quantity": "Table5 status SoC",
+   "ours": "ND",
+   "printed": "ND",
+   "match": true
+  },
+  {
+   "quantity": "Table4 cost A",
+   "ours": "284,805",
+   "printed": "284,805",
+   "match": true
+  },
+  {
+   "quantity": "Table4 QALY A",
+   "ours": "21.499",
+   "printed": "21.499",
+   "match": true
+  },
+  {
+   "quantity": "Table5 status A",
+   "ours": "D",
+   "printed": "D",
+   "match": true
+  },
+  {
+   "quantity": "Table4 cost B",
+   "ours": "259,100",
+   "printed": "259,100",
+   "match": true
+  },
+  {
+   "quantity": "Table4 QALY B",
+   "ours": "22.184",
+   "printed": "22.184",
+   "match": true
+  },
+  {
+   "quantity": "Table5 status B",
+   "ours": "ND",
+   "printed": "ND",
+   "match": true
+  },
+  {
+   "quantity": "Table4 cost AB",
+   "ours": "378,875",
+   "printed": "378,875",
+   "match": true
+  },
+  {
+   "quantity": "Table4 QALY AB",
+   "ours": "23.137",
+   "printed": "23.137",
+   "match": true
+  },
+  {
+   "quantity": "Table5 status AB",
+   "ours": "ND",
+   "printed": "ND",
+   "match": true
+  },
+  {
+   "quantity": "Table5 inc cost B",
+   "ours": "107,521",
+   "printed": "107,521",
+   "match": true
+  },
+  {
+   "quantity": "Table5 inc QALY B",
+   "ours": "1.473",
+   "printed": "1.473",
+   "match": true
+  },
+  {
+   "quantity": "Table5 ICER B",
+   "ours": "72,988",
+   "printed": "72,988",
+   "match": true
+  },
+  {
+   "quantity": "Table5 inc cost AB",
+   "ours": "119,775",
+   "printed": "119,775",
+   "match": true
+  },
+  {
+   "quantity": "Table5 inc QALY AB",
+   "ours": "0.952",
+   "printed": "0.952",
+   "match": true
+  },
+  {
+   "quantity": "Table5 ICER AB",
+   "ours": "125,764",
+   "printed": "125,764",
+   "match": true
+  }
+ ],
+ "ours_unrounded": {
+  "results": {
+   "SoC": {
+    "cost": 151579.86595738996,
+    "qaly": 20.71133146432218
+   },
+   "A": {
+    "cost": 284804.51337057265,
+    "qaly": 21.498662808437555
+   },
+   "B": {
+    "cost": 259100.41061700447,
+    "qaly": 22.184465140845496
+   },
+   "AB": {
+    "cost": 378875.19839449215,
+    "qaly": 23.136844135002608
+   }
+  },
+  "status": {
+   "SoC": "ND",
+   "B": "ND",
+   "A": "D",
+   "AB": "ND"
+  },
+  "incremental": {
+   "B": {
+    "inc_cost": 107520.5446596145,
+    "inc_qaly": 1.473133676523318,
+    "icer": 72987.63606665302
+   },
+   "AB": {
+    "inc_cost": 119774.78777748768,
+    "inc_qaly": 0.9523789941571117,
+    "icer": 125763.7857536878
+   }
+  }
+ },
+ "table2_ctrtB_12000_reading": {
+  "results": {
+   "SoC": {
+    "cost": 151579.86595738996,
+    "qaly": 20.71133146432218
+   },
+   "A": {
+    "cost": 284804.51337057265,
+    "qaly": 21.498662808437555
+   },
+   "B": {
+    "cost": 249119.17830221378,
+    "qaly": 22.184465140845496
+   },
+   "AB": {
+    "cost": 368893.9660797015,
+    "qaly": 23.136844135002608
+   }
+  },
+  "status": {
+   "SoC": "ND",
+   "B": "ND",
+   "A": "D",
+   "AB": "ND"
+  },
+  "incremental": {
+   "B": {
+    "inc_cost": 97539.31234482382,
+    "inc_qaly": 1.473133676523318,
+    "icer": 66212.12582351814
+   },
+   "AB": {
+    "inc_cost": 119774.78777748771,
+    "inc_qaly": 0.9523789941571117,
+    "icer": 125763.78575368783
+   }
+  },
+  "note": "Table 2 prints $12,000 for treatment B; text and code use $13,000"
+ },
+ "interval": "n/a \u2014 deterministic arithmetic"
+}

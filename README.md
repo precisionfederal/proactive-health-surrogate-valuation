@@ -16,6 +16,9 @@ What this repository reproduces, from public files only:
 - The valuation engine's dollar core, which reproduces HHS's published valuation of mortality risk (ASPE, Appendix D:
   Updating Value per Statistical Life Estimates, April 2021) from the inputs that document prints, and reports every
   printed value it does and does not match.
+- The valuation engine's cost-utility core, which reproduces a published cost-effectiveness analysis (Alarid-Escudero
+  et al., Medical Decision Making 2023;43(1):3-20, the Sick-Sicker cohort state-transition model) from the inputs the
+  paper prints: cohort trace, discounted costs and QALYs, incremental results, ICERs and dominance, 42 of 42 values.
 
 ## Data (downloaded by you, never redistributed here)
 
@@ -36,6 +39,7 @@ Place the NHANES .xpt and mortality .dat files in data/.
     python3 pte_paired.py           # paired comparison of hazard explained -> results/pte_paired.json
     python3 valuation_core.py       # life-table core -> results/valuation_core.json
     python3 hhs_valuation_repro.py  # HHS VSL and worked-example reproduction -> results/hhs_valuation_repro.json
+    python3 cea_repro.py            # published cost-effectiveness analysis reproduction -> results/cea_repro.json
 
 Requires Python 3, numpy, pandas, openpyxl, scikit-learn. Baselines and every comparison were declared before each run.
 
