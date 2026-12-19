@@ -40,6 +40,7 @@ Place the NHANES .xpt and mortality .dat files in data/.
     python3 valuation_core.py       # life-table core -> results/valuation_core.json
     python3 hhs_valuation_repro.py  # HHS VSL and worked-example reproduction -> results/hhs_valuation_repro.json
     python3 cea_repro.py            # published cost-effectiveness analysis reproduction -> results/cea_repro.json
+    python3 fhir_measure.py         # measure computed from FHIR R4 lab Observations vs reference -> results/fhir_measure.json
 
 Requires Python 3, numpy, pandas, openpyxl, scikit-learn. Baselines and every comparison were declared before each run.
 

@@ -84,3 +84,11 @@ Quantities declared: Table 3 cohort trace, cycles 0-5 under SoC (24 values, 3 de
 dollars) and QALYs (4, 3 decimals); Table 5 incremental costs (2), incremental QALYs (2), ICERs (2, whole dollars),
 dominance status (4). Match rule, fixed now: our unrounded value, rounded as printed, equals the printed string.
 Every mismatch reported with both values; none tuned away. Deterministic: "n/a — deterministic arithmetic".
+
+## APPEND 2026-12-18 (win-rebuild R6) — the computable measure read from FHIR R4 vs the Python reference
+Check: fhir_measure.py writes each NHANES 2005-2010 hold-out participant (the same hold-out as surrogate_bench.py) as a
+FHIR R4 Bundle: a US Core Patient with a birth date, and nine US Core laboratory Observations coded in LOINC with UCUM
+units, each lab's unit drawn at random (seed 20261218) between SI and the US conventional unit. A separate reader that
+sees only the bundle computes Phenotypic Age and the population measure (adults whose Phenotypic Age exceeds
+chronological age). Pass criterion, written into the script's assertions before its first run: every participant
+within 1e-6 years of the Python reference, and an identical measure numerator. Deterministic given the seed.

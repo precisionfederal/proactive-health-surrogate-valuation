@@ -1,0 +1,20 @@
+{
+ "run": "2026-12-18T19:30:01",
+ "seed": 20261218,
+ "cohort": "NHANES 2005-2010 hold-out (cycles 4-6), adults 20-84 with all nine labs; same hold-out as surrogate_bench.py",
+ "patients": 15189,
+ "observations": 136701,
+ "observations_in_conventional_units": 30544,
+ "age_from_birthDate_matches": 15189,
+ "per_patient_max_abs_diff_years": 2.4158453015843406e-13,
+ "patients_within_1e-6_years": 15189,
+ "measure": {
+  "definition": "adults whose Phenotypic Age exceeds chronological age",
+  "denominator": 15189,
+  "numerator_reference": 2994,
+  "numerator_fhir": 2994,
+  "rate_reference": 0.197116,
+  "rate_fhir": 0.197116
+ },
+ "standards": "FHIR R4 Bundle; US Core Patient and Laboratory Result Observation profiles; LOINC; UCUM"
+}
